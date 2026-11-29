@@ -78,3 +78,17 @@ Day 1 development and initial documentation completed.
 - Included my educational background, interests, and career goals.
 - Created information cards for my education, interests, current focus, and future goal.
 - Added responsive styling for the About Me section.
+
+## Day 4
+- Prepared the React portfolio for deployment.
+- Connected the GitHub repository to Vercel.
+- Configured the Vite build settings.
+- Successfully deployed the portfolio using Vercel.
+- Published the portfolio online with a live website link.
+- Removed the floating "React Developer" label from the profile card.
+
+## Day 5
+- Added an animated GIF background to the portfolio.
+- Replaced the "J." profile avatar with an animated GIF.
+- Updated the profile picture styling.
+- Made the Skills and Contact section backgrounds semi-transparent.

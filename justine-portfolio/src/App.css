@@ -1,9 +1,27 @@
 
 .portfolio {
+  position: relative;
+  isolation: isolate;
   width: 100%;
   overflow: hidden;
-  background: #080b14;
   color: #f8fafc;
+  background: #000;
+}
+
+.portfolio::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url('./assets/background.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.5;
 }
 
 .navbar {
@@ -209,17 +227,12 @@
 }
 
 .profile-avatar {
-  width: 100px;
-  height: 100px;
+  display: block;
+  width: 120px;
+  height: 120px;
   margin: 45px auto 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  object-fit: cover;
   border-radius: 25px;
-  background: linear-gradient(135deg, #638cff, #8055db);
-  color: white;
-  font-size: 45px;
-  font-weight: 800;
   box-shadow: 0 10px 40px #638cff44;
 }
 
@@ -315,7 +328,7 @@
 }
 
 .contact-section {
-  background: #0c111e;
+  background: rgba(12, 17, 30, 0.7);
 }
 
 .contact-section h2 span {
@@ -384,7 +397,7 @@ footer {
 
 .skills-section {
   padding: 100px 10%;
-  background: #0d1220;
+  background: rgba(13, 18, 32, 0.7);
 }
 
 .skills-section h2 {
@@ -603,4 +616,15 @@ footer {
   .about-text h3 {
     font-size: 22px;
   }
+}
+.portfolio .bg-gif {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  opacity: 0.5;
+  z-index: -1;
+  pointer-events: none;
 }

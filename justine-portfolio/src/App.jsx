@@ -1,6 +1,8 @@
 
 import { useState } from 'react'
 import './App.css'
+import profileGif from './assets/profile.gif'
+import backgroundGif from './assets/background.gif'
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -11,6 +13,7 @@ function App() {
 
   return (
     <div className="portfolio">
+      <img src={backgroundGif} alt="" className="bg-gif" />
       <nav className="navbar">
         <a href="#home" className="logo" onClick={closeMenu}>
           J<span>.</span>
@@ -88,7 +91,7 @@ function App() {
               <span className="card-dots">● ● ●</span>
             </div>
 
-            <div className="profile-avatar">J.</div>
+            <img src={profileGif} alt="Justine's profile" className="profile-avatar" />
 
             <h3>Justine</h3>
             <p>Student Web Developer</p>
